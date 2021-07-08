@@ -4,3 +4,4 @@
 ##### Ich werde vielleicht auch noch Developer API zum Plugin hinzufügen, aber das hat noch Zeit!
 ***
 ## [Screenshots](Screenshots)
+## [API](api)
