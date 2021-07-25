@@ -131,7 +131,7 @@ Wird getriggert wenn Block Break Prevent getoggled werden
 Wird getriggert wenn ein Spieler im Chat gemuted wird
 ### PlayerChatUnMuteEvent
 Wird getriggert wenn ein Spieler im Chat geunmuted wird
-### MobDupeOnKillEvent
+### MobDupeOnKillEvent (under development)
 Wird getriggert wenn MobDupe On Kill für einen Spieler angeschaltet wird
 ### PlayerKickBecauseErrorEvent
 Wird getriggert wenn ein Spieler gekickt wird wegen Error (gibt den Error mit an)
