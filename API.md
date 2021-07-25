@@ -1,6 +1,6 @@
 # Implementing the API
 Nicht vergessen in der plugin.yml "Admin-Panel" als Softdepend oder depend hinzuzufügen.
-Man kann es auch einfach als Jar Library hinzufügen.
+Man kann es leider gerade nur als Jar Library hinzufügen. Maven und Gradle werden in nächster Zeit gepacht
 ## Maven
 ```yaml
 <repository>
