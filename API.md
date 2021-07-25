@@ -2,7 +2,7 @@ Hier ist die API:
 Meine Utils Class enthält alle wichtigen Methoden und kann als API Class gewertet werden!
 Um die API nutzen zu können muss man nur das hier in seinen Code einfügen:
 `Utils.getInstance()`
-oder als Variable deklarieren:\n
+oder als Variable deklarieren:
 `private Utils utils = Utils.getInstance()`
 
 Die ganzen Methoden sind auch in der Klasse als Java Doc erklärt!
