@@ -119,9 +119,7 @@ Wird getriggert wenn alle Spieler gekickt werden
 ### ClearChatEvent
 Wird getriggert wenn der Chat gecleared wird
 ### MuteChatEvent
-Wird getriggert wenn der Chat gemuted wird
-### UnMuteChatEvent
-Wird getriggert wenn der Chat geunmuted wird
+Wird getriggert wenn der Chat gemuted/getunmuted wird
 ## Troll
 ### TrollTNTSpawnEvent
 Wird getriggert wenn ein Troll TNT gespawnt wird
