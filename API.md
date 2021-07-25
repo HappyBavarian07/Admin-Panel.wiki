@@ -11,7 +11,7 @@ Man kann es auch einfach als Jar Library hinzufügen.
 <dependency>
     <groupId>com.github.HappyBavarian07</groupId>
     <artifactId>Admin-Panel</artifactId>
-    <version>main-SNAPSHOT</version>
+    <version>d5927cc8</version>
 </dependency>
 ```
 ## Gradle
