@@ -21,7 +21,7 @@ repositories {
     maven { url 'https://jitpack.io' }
 }
 dependencies {
-    implementation 'com.github.HappyBavarian07:Admin-Panel:main-SNAPSHOT'
+    implementation 'com.github.HappyBavarian07:Admin-Panel:d5927cc8'
 }
 ```
 
