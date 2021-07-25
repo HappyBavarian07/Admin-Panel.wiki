@@ -1,4 +1,35 @@
-Hier ist die API:
+# Implementing the API
+Nicht vergessen in der plugin.yml "Admin-Panel" als Softdepend oder depend hinzuzufügen.
+Man kann es auch einfach als Jar Library hinzufügen.
+## Maven
+```yaml
+<repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+</repository>
+... 
+<dependency>
+    <groupId>com.github.HappyBavarian07</groupId>
+    <artifactId>Admin-Panel</artifactId>
+    <version>main-SNAPSHOT</version>
+</dependency>
+```
+## Gradle
+```yaml
+repositories {
+    ...
+    maven { url 'https://jitpack.io' }
+}
+dependencies {
+    implementation 'com.github.HappyBavarian07:Admin-Panel:main-SNAPSHOT'
+}
+```
+
+
+
+
+
+## Utils
 Meine Utils Class enthält alle wichtigen Methoden und kann als API Class gewertet werden!
 Um die API nutzen zu können muss man nur das hier in seinen Code einfügen:
 `Utils.getInstance()`
@@ -40,3 +71,72 @@ Replaced alle PlaceHolders von PlaceHolderAPI, alle alternativen Farb Codes (&) 
 
 11. `clearChat(int lines, boolean showplayername, Player player)`:
 leert den Chat!
+
+***
+
+Alle Events sollte man canceln können!
+# Custom Events:
+## General
+### AdminPanelOpenEvent
+Wird getriggert wenn jemand das Admin Panel öffnet und sendet ihm eine Message (man kann sie umsetzen mit setMessage(String message)
+### AdminPanelOpenForOtherEvent
+Wird getriggert wenn jemand das Admin Panel öffnet für jemand anderen und sendet ihm und dem anderen eine Message (man kann sie umsetzen mit setMessageToPlayer/ToTarget(String message)
+## Player
+### SelectPlayerEvent
+Wird getriggert wenn jemand einen Spieler im Player Manager auswählt und übergibt den Spieler der angeklickt hat und den ausgewählten
+### GiveEffectToPlayerEvent
+Wird getriggert wenn ein Spieler einem anderen einen Effect über den Player Manager gibt
+### PlayerBanEvent
+Wird getriggert wenn jemand einen Spieler bannt über den Player Manager
+### PlayerUnBanEvent
+Wird getriggert wenn jemand einen Spieler unbannt über den Player Manager
+### PlayerKickEvent
+Wird getriggert wenn jemand einen Spieler kickt über den Player Manager
+### SpawnMobOnPlayerEvent
+Wird getriggert wenn jemand Mobs bei einem Spieler spawnt (über den Player Manager)
+### MoneyGiveEvent
+Wird getriggert wenn jemand einem Spieler Geld gibt (Vault required)
+### MoneyTakeEvent
+Wird getriggert wenn jemand einem Spieler Geld wegnimmt (Vault required)
+## Plugins
+### PluginDisableEvent
+Wird getriggert wenn ein Plugin (über den Plugin Manager) disabled wird
+### PluginEnableEvent
+Wird getriggert wenn ein Plugin enabledwird
+### PluginRestartEvent
+Wird getriggert wenn ein Plugin restartet wird
+## World
+### MenuGameruleChangeEvent
+Wird getriggert sobald eine Gamerule über das World Menu geändert wird
+### GlobalPVPToggleEvent
+Wird getriggert sobald Global PVP an oder aus geschaltet wird
+## Server
+### MaintenanceModeToggleEvent
+Wird getriggert wenn der Maintenance Mode aktiviert oder deaktiviert wird
+### KickAllPlayersEvent
+Wird getriggert wenn alle Spieler gekickt werden
+### ClearChatEvent
+Wird getriggert wenn der Chat gecleared wird
+### MuteChatEvent
+Wird getriggert wenn der Chat gemuted wird
+### UnMuteChatEvent
+Wird getriggert wenn der Chat geunmuted wird
+## Troll
+### TrollTNTSpawnEvent
+Wird getriggert wenn ein Troll TNT gespawnt wird
+### VillagerSoundsToggleEvent
+Wird getriggert wenn Villager Sounds getoggled werden
+### BlockBreakPreventEvent
+Wird getriggert wenn Block Break Prevent getoggled werden
+### PlayerChatMuteEvent
+Wird getriggert wenn ein Spieler im Chat gemuted wird
+### PlayerChatUnMuteEvent
+Wird getriggert wenn ein Spieler im Chat geunmuted wird
+### MobDupeOnKillEvent
+Wird getriggert wenn MobDupe On Kill für einen Spieler angeschaltet wird
+### PlayerKickBecauseErrorEvent
+Wird getriggert wenn ein Spieler gekickt wird wegen Error (gibt den Error mit an)
+### PlayerFakeOpEvent
+Wird getriggert wenn ein Spieler fake opped wird
+### PlayerFakeDeopEvent
+Wird getriggert wenn ein Spieler fake deopped wird
