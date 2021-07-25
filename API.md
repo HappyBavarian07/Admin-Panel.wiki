@@ -93,7 +93,7 @@ Wird getriggert wenn jemand einen Spieler bannt über den Player Manager
 Wird getriggert wenn jemand einen Spieler unbannt über den Player Manager
 ### PlayerKickEvent
 Wird getriggert wenn jemand einen Spieler kickt über den Player Manager
-### SpawnMobOnPlayerEvent
+### SpawnMobOnPlayerEvent (under development)
 Wird getriggert wenn jemand Mobs bei einem Spieler spawnt (über den Player Manager)
 ### MoneyGiveEvent
 Wird getriggert wenn jemand einem Spieler Geld gibt (Vault required)
