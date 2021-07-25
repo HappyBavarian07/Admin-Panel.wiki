@@ -1,7 +1,7 @@
 # Implementing the API
 Nicht vergessen in der plugin.yml "Admin-Panel" als Softdepend oder depend hinzuzufügen.
 Man kann es leider gerade nur als Jar Library hinzufügen. Maven und Gradle werden in nächster Zeit gepacht
-## Maven
+## Maven (it does not work at all)
 ```yaml
 <repository>
     <id>jitpack.io</id>
@@ -14,7 +14,7 @@ Man kann es leider gerade nur als Jar Library hinzufügen. Maven und Gradle werd
     <version>3.0</version>
 </dependency>
 ```
-## Gradle
+## Gradle (it does not work at all)
 ```yaml
 repositories {
     ...
