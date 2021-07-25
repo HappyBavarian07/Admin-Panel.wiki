@@ -85,7 +85,7 @@ Wird getriggert wenn jemand das Admin Panel öffnet für jemand anderen und send
 ## Player
 ### SelectPlayerEvent
 Wird getriggert wenn jemand einen Spieler im Player Manager auswählt und übergibt den Spieler der angeklickt hat und den ausgewählten
-### GiveEffectToPlayerEvent
+### GiveEffectToPlayerEvent (under development)
 Wird getriggert wenn ein Spieler einem anderen einen Effect über den Player Manager gibt
 ### PlayerBanEvent
 Wird getriggert wenn jemand einen Spieler bannt über den Player Manager
