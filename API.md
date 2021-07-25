@@ -75,6 +75,7 @@ leert den Chat!
 ***
 
 Alle Events sollte man canceln können!
+Um die Events zu verwenden muss man nur einen neunen Listener mit dem Event machen!
 # Custom Events:
 ## General
 ### AdminPanelOpenEvent
