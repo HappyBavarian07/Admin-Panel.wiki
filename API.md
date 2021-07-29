@@ -4,26 +4,23 @@ Man kann es leider gerade nur als Jar Library hinzufügen. Maven und Gradle werd
 ## Maven (it does not work at all)
 ```yaml
 <repository>
-    <id>jitpack.io</id>
-    <url>https://jitpack.io</url>
+  <id>sonatype</id>
+  <url>https://oss.sonatype.org/content/groups/public/</url>
 </repository>
 ... 
 <dependency>
-    <groupId>com.github.HappyBavarian07</groupId>
-    <artifactId>Admin-Panel</artifactId>
-    <version>3.0</version>
+  <groupId>io.github.happybavarian07</groupId>
+  <artifactId>Admin-Panel</artifactId>
+  <version>1.2.3</version>
 </dependency>
 ```
 ## Gradle (it does not work at all)
 ```yaml
-repositories {
-    ...
-    maven { url 'https://jitpack.io' }
-}
 dependencies {
-    implementation 'com.github.HappyBavarian07:Admin-Panel:d5927cc8'
+    implementation 'io.github.happybavarian07:Admin-Panel:1.2.3'
 }
 ```
+(Sehe: [![Maven Central](https://img.shields.io/maven-central/v/io.github.happybavarian07/Admin-Panel.svg?label=Maven%20Central)](https://search.maven.org/search?q=g:%22io.github.happybavarian07%22%20AND%20a:%22Admin-Panel%22) für mehr Infos)
 
 
 
