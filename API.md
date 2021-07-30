@@ -11,7 +11,7 @@ Man kann es leider gerade nur als Jar Library hinzufügen. Maven und Gradle werd
 <dependency>
   <groupId>io.github.happybavarian07</groupId>
   <artifactId>Admin-Panel</artifactId>
-  <version>1.2.3</version>
+  <version>VERSION</version>
 </dependency>
 ```
 ## Gradle (it does not work at all)
